@@ -20,6 +20,10 @@ export function setAttribute(element, name, value) {
   element.setAttribute(name, value);
 }
 
+export function getBoundingClientRect(element) {
+  return element.getBoundingClientRect();
+}
+
 export function addEventListener(element, type, listener) {
   return element.addEventListener(type, listener);
 }
@@ -83,6 +87,22 @@ export async function requestFullscreen(element) {
   } catch (error) {
     return Result$Error(error.toString());
   }
+}
+
+export function clientHeight(element) {
+  return element.clientHeight;
+}
+
+export function clientLeft(element) {
+  return element.clientLeft;
+}
+
+export function clientTop(element) {
+  return element.clientTop;
+}
+
+export function clientWidth(element) {
+  return element.clientWidth;
 }
 
 export function scrollIntoView(element) {
