@@ -20,6 +20,11 @@ export function setAttribute(element, name, value) {
   element.setAttribute(name, value);
 }
 
+
+export function removeAttribute(element, name) {
+  element.removeAttribute(name);
+}
+
 export function getBoundingClientRect(element) {
   return element.getBoundingClientRect();
 }
